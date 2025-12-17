@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hi, I'm W4TRF.
 
-<!--
-**W4TRF/W4TRF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Computer Science Student**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+🎓 L1 Computer Science student  
+🌱 Currently learning programming basics  
+🚀 Just getting started on GitHub
+
+---
+
+## What I'm learning
+
+- Programming fundamentals  
+- Algorithms & data structures (basics)  
+- [Python / C / Javascript / HTML / CSS]
+
+---
+
+## GitHub
+
+📌 This GitHub is used to:
+- Practice coding
+- Share small projects and exercises
+- Track my learning progress
+
+---
+
+## Contact
+
+📧 Email: dev.probiotic939@passinbox.com
+🐙 GitHub: https://github.com/W4TRF
+
+---
+
+> *Learning one step at a time.*
